@@ -1,0 +1,6 @@
+﻿.venv/
+.venv_bad_test/
+__pycache__/
+*.pyc
+reports/
+.DS_Store

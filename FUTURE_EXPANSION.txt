@@ -1,0 +1,41 @@
+﻿Future Expansion Features
+
+1. Real Clinical Dataset Integration
+- Add direct loaders for MIMIC-IV/eICU (credentialed) with schema mapping.
+- Add ICD-to-disease label pipeline for robust supervised disease prediction.
+
+2. Better Disease Models
+- Train calibrated multi-label models (XGBoost/LightGBM + calibration).
+- Add per-disease threshold tuning and class-imbalance handling.
+
+3. Temporal Patient Modeling
+- Use time-series vitals/labs (not only latest snapshot).
+- Add early warning horizon predictions (e.g., 6h, 12h, 24h risk).
+
+4. Explainability Upgrades
+- Add SHAP-based local explanations with confidence intervals.
+- Add explanation stability checks per patient and model version.
+
+5. Clinical Rule Engine
+- Externalize medical rules into editable config files.
+- Add age/sex/comorbidity-aware rule variants.
+
+6. Data Quality and Validation
+- Add strict schema checks, unit normalization, and outlier handling.
+- Add missing-data imputation strategies with audit logs.
+
+7. UI/UX Enhancements
+- Add patient detail page with trend charts and reason timelines.
+- Add filters, search by name/ID, and PDF report export.
+
+8. Model Operations (MLOps)
+- Add model registry, experiment tracking, and versioned artifacts.
+- Add drift monitoring and periodic retraining pipeline.
+
+9. Security and Compliance
+- Add role-based access, audit trail, and encryption-at-rest.
+- Add de-identification and HIPAA-style compliance checklist.
+
+10. Deployment
+- Package as API + web app with Docker.
+- Add cloud deployment templates and CI/CD pipeline.

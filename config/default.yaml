@@ -1,0 +1,30 @@
+﻿run:
+  seed: 42
+  output_dir: reports
+
+data:
+  mode: synthetic
+  path: data/sample_patients.csv
+  n_samples: 1500
+  test_size: 0.2
+  val_size: 0.2
+
+model:
+  target_column: target
+  features:
+    - age
+    - systolic_bp
+    - diastolic_bp
+    - heart_rate
+    - glucose
+    - creatinine
+    - wbc
+    - spo2
+    - respiratory_rate
+    - temperature
+
+explain:
+  top_k: 5
+  n_bootstrap: 30
+  noise_std: 0.02
+  preview_rows: 5

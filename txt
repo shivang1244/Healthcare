@@ -1,0 +1,36 @@
+﻿## Step 19 - CSV Mode Validation
+- Added config/csv_input.yaml for file-input runs.
+- Executed:
+  - python -m src.models.train --config config/csv_input.yaml
+  - python -m src.explain.run_explanations --config config/csv_input.yaml
+- Result: Both commands succeeded and regenerated reports outputs using CSV input.
+## Step 29-32 Update
+- Added low BP -> hypotension/weakness risk logic.
+- UI now shows primary_condition, possible_disease_risk, and risk_drivers clearly.
+- Probabilities are rounded and outputs are easier to read.
+## Step 33-37 Update
+- Added learned disease prediction mode in UI using optional disease_* label columns.
+- Rule mode remains fallback if disease labels are not provided.
+- Added sample_patients_with_disease_labels.csv and updated README.
+## Step 38-41 Update
+- Added dataset source catalog from web search.
+- Downloaded Synthea large CSV bundle into workspace.
+- Built data/synthea_large_model_input.csv with disease_* labels for learned disease prediction.
+- Updated README with commands.
+## Step 42 Update
+- Added optional script to generate much larger Synthea populations.
+## Step 43-46 Update
+- Fixed crash when target has one class.
+- UI now auto-falls back safely and shows mode/warning.
+- Regenerated synthea_large_model_input.csv with balanced targets.
+## Step 47-49 Update
+- Added optional `name` column handling (blank allowed, no errors).
+- Regenerated synthea_large_model_input.csv with empty name column.
+- Updated README and validated syntax.
+
+
+python -m streamlit run src/ui/app.py
+
+
+
+
